@@ -1,0 +1,6 @@
+{
+  "name": "UrbanPulse",
+  "description": "Smart citizen reporting and municipal coordination platform with predictive AI analytics, interactive map, and gamified community leaderboard.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

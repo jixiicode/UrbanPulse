@@ -1,0 +1,56 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "User profiles of the application",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "email": { "type": "string" },
+        "phone": { "type": "string" },
+        "city": { "type": "string" },
+        "role": { "type": "string" },
+        "points": { "type": "number" },
+        "xp": { "type": "number" },
+        "level": { "type": "number" },
+        "badges": { "type": "array" },
+        "reports": { "type": "number" },
+        "verified": { "type": "number" },
+        "joinedAt": { "type": "string" },
+        "photoURL": { "type": "string" }
+      }
+    },
+    "Issue": {
+      "title": "Issue",
+      "description": "Reported city issues",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "category": { "type": "string" },
+        "priority": { "type": "string" },
+        "status": { "type": "string" },
+        "location": { "type": "object" },
+        "reportedBy": { "type": "string" },
+        "reportedAt": { "type": "string" },
+        "votes": { "type": "number" },
+        "comments": { "type": "number" },
+        "verified": { "type": "boolean" },
+        "verifiedBy": { "type": "number" },
+        "updates": { "type": "array" }
+      }
+    }
+  },
+  "firestore": {
+    "users/{userId}": {
+      "schema": "User",
+      "description": "User profiles"
+    },
+    "issues/{issueId}": {
+      "schema": "Issue",
+      "description": "Reported city issues"
+    }
+  }
+}
